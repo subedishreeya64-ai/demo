@@ -1,0 +1,31 @@
+.h1{
+    color:red
+}
+.p1{
+    color:rgb(173, 175, 31);font-size: larger; 
+}
+#h{
+    color:aqua;
+}
+.div{
+      height: 40px;
+      width: 50px;
+       border: 1px solid rgb(62, 229, 40);
+    background-color: rgb(62, 229, 40);
+border-radius: 100px;
+/* border-bottom-right-radius: 20px; */
+}
+.light{
+    height: 40px;
+    width: 50px;
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 100px;
+}
+.light2{
+    height: 40px;
+    width: 50px;
+    border : 1px solid yellow;
+    background-color: yellow;
+    border-radius: 100px;
+}

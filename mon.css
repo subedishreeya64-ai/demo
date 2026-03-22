@@ -1,0 +1,28 @@
+.div{
+     border: 1px solid red;
+    width: 200px;
+    height: 200px;
+    margin-top: 50px;
+  
+    
+}
+.div2{
+    height: 200px;
+    width:200px;
+    border : 1px solid red;
+    margin-bottom: 50px;
+
+
+}
+.p{
+    color:blueviolet;
+   margin-top: 30px;
+   margin-left: 70px;
+   font-size:larger;
+}
+.p2{
+    color:yellow;
+    margin-top: 40px;
+    margin-left: 60px;
+    font-size: large;
+}

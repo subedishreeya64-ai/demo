@@ -1,0 +1,45 @@
+.bg{
+    background-color: whitesmoke;
+}
+
+
+
+.one{
+    margin-left: 450px;
+    color:black
+}
+.box1{
+    margin-left: 475px;
+    border:2px solid black;
+    width: 220px;
+    height:120px;
+    color:black;
+    padding-left: 20px;
+}
+.box2{
+    margin-top: 20px;
+     margin-left: 450px;
+    border:2px solid black;
+    width: 280px;
+    height:100px;
+    color:black;
+    padding-left: 20px;
+    }
+    .box3{
+         margin-top: 20px;
+    margin-left: 475px;
+    border:2px solid black;
+    width: 240px;
+    height:120px;
+    color:black;
+    padding-left: 20px;
+    }
+    .box4{
+         margin-top: 20px;
+    margin-left: 465px;
+    border:2px solid black;
+    width: 300px;
+    height:100px;
+    color:black;
+    padding-left: 20px;
+    }

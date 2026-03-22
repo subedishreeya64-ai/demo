@@ -1,0 +1,90 @@
+body{
+    overflow-x: hidden;
+}
+.first{
+    border:1px solid black;
+    height: 180px;
+    width: 1250px;
+    background-color: rgb(22, 160, 114);
+    color: white;
+    text-align: center;
+
+}
+.second{
+    border: 1px solid black;
+    height: 50;
+    width:1250px;
+    background-color: rgb(26, 26, 30);
+color: white;
+text-align: center;
+}
+.third{
+    border : 1px solid whitesmoke;
+    height: 150px;
+    width: 1000px;
+    color: black;
+    background-color: rgba(222, 203, 203, 0.162);
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 90px;
+    text-align: right 30px;
+}
+.Fourth{
+     border : 1px solid whitesmoke;
+    height: 150px;
+    width: 1000px;
+    color: black;
+    background-color: rgba(222, 203, 203, 0.162);
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 90px;
+}
+
+.heading{
+   color: rgb(22, 160, 114);
+
+}
+.last{
+    border : 1px solid whitesmoke;
+    height : 20px;
+    width : 900px;
+ margin:auto;
+ display: flex;
+ flex-wrap: wrap;
+ flex-direction: row;
+ justify-content: space-evenly;
+}
+.one{
+    background-color: rgb(22, 160, 114);
+    color: white;
+    height: 40px;
+    width: 150px;
+    /* border: 1px solid red; */
+    /* margin-left: 20px; */
+    border-radius: 15px;
+}
+.project{
+    background-color: rgba(222, 203, 203, 0.162);
+    border-radius: 20px;
+    border: 1px solid whitesmoke;
+    width: 900px;
+    height: 300px;
+    margin-left: 90px;
+    margin-top: 30px;
+    text-align: right 30px;
+}
+.tablebg{
+    
+    background-color: rgb(22, 160, 114) ;
+    color: white;
+}
+.tb{
+    height: 70%;
+    width: 90%;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.para{
+    text-align: center;
+    
+}

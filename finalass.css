@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+body{
+    height: auto;
+    margin:0;
+    font-family:'Segoe UI';
+    background:#fdf6f0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+header{
+    height: auto;
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:5px 40px;
+    background:#5e548e;
+    color:white;
+    flex-wrap:wrap;
+    position: relative;
+    margin-bottom: 30px;
+
+}
+
+.logo{
+    background:white;
+    color:#5e548e;
+    padding:10px;
+    border-radius:50%;
+    font-weight:bold;
+}
+
+
+.title{
+    font-size:30px;
+    font-weight:bolder;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-right: 60px; 
+    
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+    
+
+.home{
+    
+    margin-top: 30px;
+    text-align:center;
+    padding: 30px;
+     color:#5e548e;
+}
+
+
+
+.categories{
+    padding:30px;
+}
+
+.box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    gap:15px;
+}
+
+.type{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.type:hover{
+    transform:scale(1.05);
+}
+
+
+
+.book-list{
+    border: 1px solid whitesmoke;
+    height: 500px;
+    width: 100%;
+
+} 
+.photo{
+    display: flex;
+    gap:5px;
+    flex-wrap: wrap;
+}
+.photo img{
+    border:1px solid rgb(66, 13, 13);
+    width: 16%;
+    height:240px;
+
+}
+
+.shreeya:hover{
+    scale: 0.9;
+}
+
+.shreeya{
+
+    transition: 0.5s;
+}
+.about{
+    margin-top: 50px;
+    border: 1px solid whitesmoke;
+    text-align:center;
+    background-color: wheat;
+}
+.about:hover{
+    cursor: pointer;
+
+}
+
+.about h2{
+    font-family: cursive;
+    font-size: 800;
+}
+
+
+.contact{
+    padding:40px;
+    text-align:center;
+    background-color: whitesmoke;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+form input{
+    width:250px;
+    padding:10px;
+}
+form textarea{
+    width:250px;
+    padding:10px;
+}
+
+form button{
+    background:#5e548e;
+    color:white;
+    padding:10px;
+    border:none;
+}
+
+footer{
+    height: auto;
+    background:#5e548e;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

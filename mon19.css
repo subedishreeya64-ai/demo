@@ -1,0 +1,22 @@
+.first{
+    border:1px solid black;
+    width: 1250px;
+    background-color: rgb(6, 6, 36);
+    color: white;
+    height: 50px;
+    
+}
+.button{
+    width: 50px;
+    height: 20px;
+    background-color: blue;
+    color: white;
+}
+.second{
+    width: 1250px;
+    height: 700px;
+    background-color: rgb(156, 154, 154);
+}
+.div{
+    
+}
